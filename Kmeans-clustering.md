@@ -7,7 +7,7 @@ c)	Calculate each cluster centre again;<br>
 d)	Calculate the standard measurement function. If the method reaches the maximum number of iterations, stop, otherwise, continue the operation.
 
 <div align=center>
-<img width="605" src="https://george-chou-github-io.vercel.app/covers/MSSC/f5.png"/><br>
+<img width="605" src="https://picrepo.netlify.app/MSSC/f5.png"/><br>
 <b>Figure 5: Process of K-means clustering</b>
 </div>
 
@@ -64,7 +64,7 @@ for name, est in estimators:
 ```
 
 <div align=center>
-<img width="605" src="https://george-chou-github-io.vercel.app/covers/MSSC/f6.png"/><br>
+<img width="605" src="https://picrepo.netlify.app/MSSC/f6.png"/><br>
 <b>Figure 6: Results of task 3(3)</b>
 </div>
 
@@ -73,7 +73,7 @@ for name, est in estimators:
 The results slightly change after the algorithm is repeated for several times:
 
 <div align=center>
-<img width="605" src="https://george-chou-github-io.vercel.app/covers/MSSC/f7.png"/><br>
+<img width="605" src="https://picrepo.netlify.app/MSSC/f7.png"/><br>
 <b>Figure 7: Results of task 3(4)</b>
 </div>
 
@@ -97,6 +97,6 @@ plt.show()
 ```
 
 <div align=center>
-<img width="605" src="https://george-chou-github-io.vercel.app/covers/MSSC/f8.png"/><br>
+<img width="605" src="https://picrepo.netlify.app/MSSC/f8.png"/><br>
 <b>Figure 8: Results of task 3(5)</b>
 </div>
