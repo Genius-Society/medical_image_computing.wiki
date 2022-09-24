@@ -17,7 +17,7 @@ plt.show()
 ```
 
 <div align=center>
-<img width="605" src="https://george-chou-github-io.vercel.app/covers/MSSC/f2.png"/><br>
+<img width="605" src="https://picrepo.netlify.app/MSSC/f2.png"/><br>
 <b>Figure 2: Results of task 2(1)</b>
 </div>
 
@@ -40,7 +40,7 @@ plt.show()
 ```
 
 <div align=center>
-<img width="605" src="https://george-chou-github-io.vercel.app/covers/MSSC/f3.png"/><br>
+<img width="605" src="https://picrepo.netlify.app/MSSC/f3.png"/><br>
 <b>Figure 3: Results of task 2(2)</b>
 </div>
 
@@ -58,7 +58,7 @@ plt.show()
 ```
 
 <div align=center>
-<img width="605" src="https://george-chou-github-io.vercel.app/covers/MSSC/f4.png"/><br>
+<img width="605" src="https://picrepo.netlify.app/MSSC/f4.png"/><br>
 <b>Figure 4: Results of task 2(3)</b>
 </div>
 
