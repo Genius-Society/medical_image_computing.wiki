@@ -17,7 +17,7 @@ plt.show()
 ```
 
 <div align=center>
-<img width="605" src="https://picrepo.netlify.app/MSSC/f2.png"/><br>
+<img width="605" src="https://user-images.githubusercontent.com/20459298/233114923-a88324fe-1800-45a5-a6d1-1ecc6b0da77d.png"/><br>
 <b>Figure 2: Results of task 2(1)</b>
 </div>
 
@@ -40,7 +40,7 @@ plt.show()
 ```
 
 <div align=center>
-<img width="605" src="https://picrepo.netlify.app/MSSC/f3.png"/><br>
+<img width="605" src="https://user-images.githubusercontent.com/20459298/233114758-3c608c2e-01fd-418a-a031-05ad6a8e4a93.png"/><br>
 <b>Figure 3: Results of task 2(2)</b>
 </div>
 
@@ -58,7 +58,7 @@ plt.show()
 ```
 
 <div align=center>
-<img width="605" src="https://picrepo.netlify.app/MSSC/f4.png"/><br>
+<img width="605" src="https://user-images.githubusercontent.com/20459298/233114820-d2a3e181-dc89-4138-9518-4d9a36df8ac3.png"/><br>
 <b>Figure 4: Results of task 2(3)</b>
 </div>
 
