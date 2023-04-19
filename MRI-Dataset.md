@@ -25,6 +25,6 @@ plt.show()
 ```
 
 <div align=center>
-<img width="605" src="![f1](https://user-images.githubusercontent.com/20459298/233115738-4e752119-f149-4a33-b5d9-d3363e5f139e.png)"/><br>
+<img width="605" src="https://user-images.githubusercontent.com/20459298/233115738-4e752119-f149-4a33-b5d9-d3363e5f139e.png"/><br>
 <b>Figure 1: Results of task 1</b>
 </div>
