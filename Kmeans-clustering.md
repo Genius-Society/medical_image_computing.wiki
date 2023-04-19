@@ -97,6 +97,6 @@ plt.show()
 ```
 
 <div align=center>
-<img width="605" src="![f8](https://user-images.githubusercontent.com/20459298/233115505-6bb4f3dc-2c0e-465b-b424-b741196def4b.png)"/><br>
+<img width="605" src="https://user-images.githubusercontent.com/20459298/233115505-6bb4f3dc-2c0e-465b-b424-b741196def4b.png"/><br>
 <b>Figure 8: Results of task 3(5)</b>
 </div>
