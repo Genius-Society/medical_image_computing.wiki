@@ -1,4 +1,3 @@
-# Welcome to the MIC wiki!
 
 ## Introduction
 
