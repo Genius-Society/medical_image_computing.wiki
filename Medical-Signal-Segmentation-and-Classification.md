@@ -1,4 +1,4 @@
-## Welcome to the Medical Signal Segmentation and Classification (MSSC) wiki!
+Welcome to the Medical Signal Segmentation and Classification (MSSC) wiki!
 
 The project is dedicated to the segmentation and classification of medical imaging signals including boundary detection filters, Kmeans clustering algorithms, support vector machines (SVM) and other methods. The dataset uses MRI data of size 157 x 189 x 68.
 
