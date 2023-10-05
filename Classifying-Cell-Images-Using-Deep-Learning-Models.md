@@ -1,5 +1,9 @@
 Welcome to the HEp-2_cell_classification wiki!
 
+This project is to exercise how to use deep CNN models to classify cell images. Efficient Human Epithelial-2 (HEp-2) cell image classification can facilitate the diagnosis of many autoimmune diseases.
+
+这个项目是练习如何使用深度 CNN 模型对细胞图像进行分类。 高效的人类上皮细胞 2 (HEp-2) 细胞图像分类可以促进许多自身免疫性疾病的诊断。
+
 ## Purpose
 
 This project is to exercise how to use deep CNN models to classify cell images. Efficient Human Epithelial-2 (HEp-2) cell image classification can facilitate the diagnosis of many autoimmune diseases.
