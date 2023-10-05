@@ -1,5 +1,9 @@
 Welcome to the AD-prediction wiki!
 
+This project is for AD prediction. Predict whether each of the 10 subjects in the test is an AD patient or not. This includes extracting the feature representation from each subject's MR brain image and classifying these feature vectors using Support Vector Machines.
+
+该项目用于阿兹海默症预测。测试中的10名受试者是否都是阿兹海默症患者。 这包括从每个受试者的 MR 大脑图像中提取特征表示，并使用支持向量机对这些特征向量进行分类。
+
 ## Purpose
 
 This project is for AD prediction. Students are expected to be applying what they have learnt in Lab 1 about brain image processing and in Lab 2 about medical image classification to complete this project. 
