@@ -12,7 +12,7 @@ Medical image computing (MIC) is an interdisciplinary field at the intersection 
 
 3D Slicer download at <https://download.slicer.org>
 
-Sample data download at <https://github.com/george-chou/MIC/releases/tag/v1.1>
+Sample data download at <https://github.com/MuGeminorum/Medical_Image_Computing/releases/tag/v1.1>
 
 ## Usage
 
